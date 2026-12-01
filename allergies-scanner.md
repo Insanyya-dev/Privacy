@@ -4,7 +4,7 @@ title: Privacy Policy — My Allergies Scanner
 
 # Privacy Policy — My Allergies Scanner
 
-**Last updated:** November 10, 2026  
+**Last updated:** December 1, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -27,6 +27,7 @@ The app connects to the internet only to:
 
 - fetch product information from the OpenFoodFacts open food database;
 - load ads and the consent form (Free version only).
+- deliver a message or a crash report to us, only if you choose to send one with the in-app contact form.
 
 This policy explains exactly what data is involved, how it is used, and your rights over it.
 
@@ -121,15 +122,31 @@ You can opt out of personalised ads or reset your Advertising ID in Android Sett
 
 The **Premium version contains no ads**: Google AdMob is not started and no advertising data is collected.
 
-### 2.12 Contacting us (optional)
+### 2.12 In-app contact form (optional)
 
-The **Contact** option in Settings opens your own email app with our address filled in (and the app version, to help us). Your message then reaches us through your own email provider, by your own action. We use it only to answer you. We never use it for marketing, never sell it and never share it.
+If, and only if, you fill in and send the contact form, the following is sent:
+
+- the email address you type, so we can reply to you;
+- the subject and the message you write;
+- the app version, the Android version and the app language (added automatically, to help us understand your report).
+
+The phone model, device identifiers, your location, your people and your allergies are **not** sent.
+
+The message goes over an encrypted connection (HTTPS) to a small program we run on **Google Apps Script**, inside our own Google account, which emails it to our support inbox (**Gmail**, insanyya.support@gmail.com). Google therefore processes the message as our email provider. Like any website, Google's servers see the connection's IP address; our program does not receive it and it is never included in the email we read. We use your message only to read it and answer you. We never use it for marketing, never sell it and never share it with anyone else.
+
+If you choose to write from your own email app instead, your message reaches us through your own email provider, by your own action.
+
+Contacting us is optional. Every feature of the app works without it.
+
+### 2.13 Crash reports (optional)
+
+If the app crashes, it keeps **one** small text file on your device about the last crash only: the app version, the Android version, the date and the technical error trace. It contains no device identifier, no account and none of your people, allergies, scans or settings. The next time you open the app, it asks whether you want to send it. It is sent **only** if you press Send, through the in-app contact form (see 2.12). Either way, the file is then deleted from your device. Android's own crash statistics on Google Play (Android vitals) work as for any app, under Google's policies.
 
 ---
 
 ## 3. Data we do not collect
 
-Apart from what you choose to send us by email (section 2.12), we do **not** collect or have access to:
+Apart from what you choose to send us through the contact form or by email (sections 2.12 and 2.13), we do **not** collect or have access to:
 
 - your allergies, intolerances or any health information;
 - the names of the people you add;
@@ -152,6 +169,7 @@ The app does not require an account or a login.
 | OpenFoodFacts API | Free + Premium | Product information (ingredients, images) |
 | Google ML Kit (on-device) | Free + Premium | Barcode scanning, text reading |
 | Google Play services | Free + Premium | App delivery and updates |
+| Google Apps Script + Gmail | Free + Premium | Delivering the in-app contact form and crash reports you choose to send to our inbox |
 | Google AdMob | Free only | Advertising |
 | Google User Messaging Platform | Free only | Advertising consent (EEA / UK) |
 
@@ -173,7 +191,7 @@ ML Kit runs entirely on your device: images and text are not sent to Google for 
 
 **Advertising data (Free version):** handled by Google under its own retention rules. You can manage it at <https://myaccount.google.com>.
 
-**Emails you send us:** kept in our support inbox as long as needed to answer you. Write to insanyya.support@gmail.com and we will delete your messages and email address, unless the law requires us to keep them.
+**Contact messages, crash reports and emails you send us:** kept in our support inbox as long as needed to answer you. Write to insanyya.support@gmail.com and we will delete your messages and email address, unless the law requires us to keep them.
 
 ---
 
@@ -188,7 +206,7 @@ If you live in the European Economic Area, the United Kingdom or another place w
 - receive it in a **portable** format;
 - **withdraw consent** at any time (for example for personalised ads in the Free version).
 
-Your allergy data and your products stay on your device, so you control them yourself in the app (editing or deleting people, deleting products, clearing app data). The only data that reaches us is what you send us by email: for that, write to insanyya.support@gmail.com and we will answer within 30 days.
+Your allergy data and your products stay on your device, so you control them yourself in the app (editing or deleting people, deleting products, clearing app data). The only data that reaches us is what you send through the contact form or by email: for that, write to insanyya.support@gmail.com and we will answer within 30 days.
 
 For data handled by third parties (Google, OpenFoodFacts), you can also contact them directly using the links in section 4.
 
@@ -206,9 +224,9 @@ In the Free version, ads are not personalised for users who have not given conse
 
 Data on your device (people, allergies, products, settings) is kept in the app's private storage, which other apps cannot read.
 
-Everything the app sends over the internet (to OpenFoodFacts, to Google AdMob) uses encrypted connections (HTTPS).
+Everything the app sends over the internet (to OpenFoodFacts, to our contact form, to Google AdMob) uses encrypted connections (HTTPS).
 
-We do not run any server that stores personal data. The security of the data on your device also depends on your device (screen lock, encryption).
+We do not run any server that stores personal data: contact messages are delivered to our support inbox (section 2.12). The security of the data on your device also depends on your device (screen lock, encryption).
 
 ---
 
