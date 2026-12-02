@@ -76,11 +76,31 @@ https://policies.google.com/technologies/ads
   app's data in your Google account backup, which Google encrypts. This is controlled by your
   phone's backup settings, not by us.
 
-## Deleting your data
-- In the app: clear your history and remove saved products.
-- All of it at once: Settings › Apps › Insect Tracker › Storage › Clear storage, or uninstall the app.
-- Ads: reset your advertising ID in your phone's settings.
-- Open Food Facts contributions: contact Open Food Facts.
+## Deleting your data {#delete-your-data}
+You have no account with us and we keep no copy of your data, so there is nothing to delete on our side: your data
+is on your phone, and you delete it there.
+
+**Everything at once:** Android Settings › Apps › Insect Tracker (or Insect Tracker Premium) › Storage › **Clear
+storage**, or uninstall the app. This deletes your history, saved products, settings, statistics, quiz progress
+and the photos you took in the app.
+
+**Part of it, in the app:**
+- **Saved products** (Premium): open the product in My products › **Remove**.
+- **Your own ingredients** (Premium): Settings › Your own ingredients › remove a word.
+- **Recent searches** (Premium): Search › **Clear**.
+- **What you avoid:** Settings › What to avoid › turn a choice off.
+
+**Product photos and data from Open Food Facts** are kept in a cache on your phone and replaced over time; clearing
+the app's storage removes them at once.
+
+**Your contributions to Open Food Facts** (a product you added or edited from the app) belong to the open
+database and are kept under its rules. To ask for their deletion, write to contact@openfoodfacts.org.
+
+**Advertising data** (free app only) is handled by Google: reset or delete your advertising ID in Android Settings
+› Google › Ads (or Privacy › Ads), and manage your Google data at <https://myaccount.google.com>.
+
+**Messages you sent us:** write to insanyya.support@gmail.com and we delete your messages and email address,
+unless the law requires us to keep them.
 
 ## Children
 The apps are not directed at children under 13, and we do not knowingly collect personal
