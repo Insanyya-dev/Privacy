@@ -116,6 +116,10 @@ You can opt out of personalised ads or reset your Advertising ID in Android Sett
 
 ---
 
+### 2.10 Opening a product in our other apps (optional)
+
+On a product's page you can tap "Open in" one of our other apps (for example Vegetarian or Halal Scanner) if you have it installed. The product's barcode, name and ingredient list are then handed to that app **on your phone**, through Android; nothing is sent over the internet and nothing reaches us. If the app is not installed, its Google Play page opens instead.
+
 ## 3. Data we do not collect
 
 Apart from what you choose to send us by email (section 2.8), we do **not** collect or have access to:
@@ -148,7 +152,7 @@ The app does not require an account or a login.
 - Google privacy policy (ML Kit, Play services, Billing, Block Store, AdMob, UMP): <https://policies.google.com/privacy>
 - Google AdMob partner policies: <https://support.google.com/admob/answer/6128543>
 
-ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading.
+ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading. Like every app that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a per-installation identifier that does not identify you or your phone, speed and error codes) so Google can keep it working. Google does not pass this data to anyone else (<https://developers.google.com/ml-kit/android-data-disclosure>).
 
 ---
 
