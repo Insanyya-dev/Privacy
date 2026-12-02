@@ -8,6 +8,7 @@ Privacy policies of the apps published by **insanyya-dev** on Google Play.
 
 | App | Policy |
 |---|---|
+| Insect Tracker (Free and Premium) | [Read the policy](insect-tracker) |
 | My Allergies Scanner (Free and Premium) | [Read the policy](allergies-scanner) |
 | My Halal Scanner (Free and Premium) | [Read the policy](halal-scanner) |
 | My Vegan Scanner (Free and Premium) | [Read the policy](vegan-scanner) |
