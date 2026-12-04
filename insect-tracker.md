@@ -4,7 +4,7 @@ title: Privacy Policy — Insect Tracker
 
 # Privacy Policy — Insect Tracker
 
-**Last updated:** December 2, 2026  
+**Last updated:** December 4, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -12,8 +12,9 @@ This policy covers both Android apps: **Insect Tracker** (free, with ads) and **
 (paid, no ads), also listed as Food Insect Tracker. "We" means the developer of these apps.
 
 ## In short
-- There is no account, no sign-in, no analytics and no crash reporting. We, the developer, receive
-  none of your data.
+- There is no account, no sign-in, no analytics and no crash reporting of our own. We, the developer,
+  receive none of your data. Google's on-device scanner (ML Kit) sends Google a small diagnostic
+  report (see "Camera and photos").
 - Your settings, scans and saved products stay on your phone.
 - To look up a product, the app sends its barcode (or your search words) to Open Food Facts, a
   free public food database.
@@ -33,6 +34,12 @@ We cannot see any of this. The home-screen widget shows your last scan from this
 The app uses the camera only while the scanner is open, to read barcodes and ingredient labels.
 Both are read **on your phone** (Google ML Kit, on-device). The photos are not uploaded. They are
 sent only if you choose to add or edit a product on Open Food Facts (see below).
+
+ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading. Like every app
+that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a
+per-installation identifier that does not identify you or your phone, speed and error codes) so Google can keep it
+working. This happens in both apps, Premium included. Google does not pass this data to anyone else
+(<https://developers.google.com/ml-kit/android-data-disclosure>).
 
 ## Microphone (dictating)
 If you tap "Speak instead of typing", your phone's own speech recognition service (for example
@@ -85,6 +92,7 @@ storage**, or uninstall the app. This deletes your history, saved products, sett
 and the photos you took in the app.
 
 **Part of it, in the app:**
+- **History:** History › tap **✕** next to a scan to delete it, or **Clear history** to delete them all.
 - **Saved products** (Premium): open the product in My products › **Remove**.
 - **Your own ingredients** (Premium): Settings › Your own ingredients › remove a word.
 - **Recent searches** (Premium): Search › **Clear**.
