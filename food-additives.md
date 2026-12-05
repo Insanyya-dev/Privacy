@@ -4,7 +4,7 @@ title: Privacy Policy — Food Additives
 
 # Privacy Policy — Food Additives
 
-**Last updated:** DRAFT, to be dated on release of version 5.0  
+**Last updated:** December 5, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
