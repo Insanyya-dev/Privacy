@@ -4,7 +4,7 @@ title: Privacy Policy — My Vegan Scanner
 
 # Privacy Policy — My Vegan Scanner
 
-**Last updated:** November 11, 2026  
+**Last updated:** December 6, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -13,7 +13,8 @@ This policy covers both Android apps: **My Vegan Scanner** (free, with ads) and
 
 ## In short
 - There is no account, no sign-in, no analytics and no crash reporting. We, the developer, receive
-  none of your data.
+  none of your data. Google's on-device scanner (ML Kit) sends Google a small diagnostic
+  report (see "Camera and photos").
 - Your settings, scans and saved products stay on your phone.
 - To look up a product, the app sends its barcode (or your search words) to Open Food Facts, a
   free public food database.
@@ -33,6 +34,12 @@ We cannot see any of this.
 The app uses the camera only while the scanner is open, to read barcodes and ingredient labels.
 Both are read **on your phone** (Google ML Kit, on-device). The photos are not uploaded. They are
 sent only if you choose to add a product to Open Food Facts (see below).
+
+ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading. Like every app
+that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a
+per-installation identifier that does not identify you or your phone, speed and error codes) so Google can keep it
+working. This happens in both apps, Premium included. Google does not pass this data to anyone else
+(<https://developers.google.com/ml-kit/android-data-disclosure>).
 
 ## Microphone (dictating ingredients)
 If you tap the microphone to dictate an ingredient list, your phone's own speech recognition
