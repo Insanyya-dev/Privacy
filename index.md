@@ -8,6 +8,7 @@ Privacy policies of the apps published by **insanyya-dev** on Google Play.
 
 | App | Policy |
 |---|---|
+| Burhan — Quran quiz | [Read the policy](burhan) |
 | Food Additives (Free and Premium) | [Read the policy](food-additives) |
 | Insect Tracker (Free and Premium) | [Read the policy](insect-tracker) |
 | My Allergies Scanner (Free and Premium) | [Read the policy](allergies-scanner) |
