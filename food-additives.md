@@ -4,7 +4,7 @@ title: Privacy Policy — Food Additives
 
 # Privacy Policy — Food Additives
 
-**Last updated:** December 5, 2026  
+**Last updated:** December 8, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -24,7 +24,8 @@ The additive information is built into the app and works offline. The app connec
 
 - fetch product information from the OpenFoodFacts open food database;
 - load ads and the consent form (Free users only, see 2.9);
-- check your Premium purchase with Google Play.
+- check your Premium purchase with Google Play;
+- deliver a message to us, if you choose to send one with the in-app Contact or Report a mistake form (see 2.8).
 
 This policy explains exactly what data is involved, how it is used, and your rights over it.
 
@@ -89,9 +90,21 @@ New users get a free Premium trial (a few days). To make sure a trial is given o
 
 If you turned on Android backup in your phone's settings, Android may include the app's data (history, favourites, settings) in **your own** Google account backup, so it comes back on a new phone. This backup is made by Android in your Google account, not by us; we cannot access it. You can turn it off in Android Settings → Google → Backup.
 
-### 2.8 Contacting us (optional)
+### 2.8 Contact and "Report a mistake" form (optional)
 
-The **Contact** option in Settings opens your own email app with our address filled in (and the app version, to help us). Your message then reaches us through your own email provider, by your own action. We use it only to answer you. We never use it for marketing, never sell it and never share it.
+If, and only if, you fill in and send the **Contact** or **Report a mistake** form, the following is sent:
+
+- the email address you type, so we can reply to you;
+- the subject and the message you write (a report about a product or an additive already names it in the subject, for example its E-number or the product's name and barcode);
+- the app version, the Android version and the app language (added automatically, to help us understand your message).
+
+The phone model, device identifiers, your location, your history and your diets are **not** sent.
+
+The message goes over an encrypted connection (HTTPS) to a small program we run on **Google Apps Script**, inside our own Google account, which emails it to our support inbox (**Gmail**, insanyya.support@gmail.com). Google therefore processes the message as our email provider. Like any website, Google's servers see the connection's IP address; our program does not receive it and it is never included in the email we read. We use your message only to read it and answer you. We never use it for marketing, never sell it and never share it with anyone else.
+
+If the form cannot reach our program, it offers to open your own email app with the text filled in; your message then reaches us through your own email provider, by your own action.
+
+Contacting us is optional. Every feature of the app works without it.
 
 ### 2.9 Advertising (Free users only)
 
@@ -122,11 +135,11 @@ On a product's page you can tap "Open in" one of our other apps (for example Veg
 
 ## 3. Data we do not collect
 
-Apart from what you choose to send us by email (section 2.8), we do **not** collect or have access to:
+Apart from what you choose to send us through the contact form or by email (section 2.8), we do **not** collect or have access to:
 
 - your history, favourites, watched products or scans;
 - your diets or any health information;
-- your name, email address or any account;
+- your name, email address (unless you type it in the contact form to get an answer) or any account;
 - your location (precise or approximate);
 - your contacts, calendar or messages;
 - your browsing history or data from other apps;
@@ -147,6 +160,7 @@ The app does not require an account or a login.
 | Google Block Store | everyone | Remembers the end of the free trial across reinstalls (2.6) |
 | Google AdMob | Free users only | Advertising |
 | Google User Messaging Platform | Free users only | Advertising consent (EEA / UK) |
+| Google Apps Script and Gmail | only if you send the contact form | Delivers your message to our support inbox (2.8) |
 
 - OpenFoodFacts privacy policy: <https://world.openfoodfacts.org/privacy>
 - Google privacy policy (ML Kit, Play services, Billing, Block Store, AdMob, UMP): <https://policies.google.com/privacy>
@@ -166,7 +180,7 @@ ML Kit runs entirely on your device: images and text are not sent to Google for 
 
 **Advertising data (Free users):** handled by Google under its own retention rules. You can manage it at <https://myaccount.google.com>.
 
-**Emails you send us:** kept in our support inbox as long as needed to answer you. Write to insanyya.support@gmail.com and we will delete your messages and email address, unless the law requires us to keep them.
+**Messages and emails you send us:** kept in our support inbox as long as needed to answer you. Write to insanyya.support@gmail.com and we will delete your messages and email address, unless the law requires us to keep them.
 
 ---
 
@@ -181,7 +195,7 @@ If you live in the European Economic Area, the United Kingdom or another place w
 - receive it in a **portable** format;
 - **withdraw consent** at any time (for example for personalised ads).
 
-Your history and settings stay on your device, so you control them yourself in the app (deleting history, favourites, watched products, clearing app data). The only data that reaches us is what you send us by email: for that, write to insanyya.support@gmail.com and we will answer within 30 days.
+Your history and settings stay on your device, so you control them yourself in the app (deleting history, favourites, watched products, clearing app data). The only data that reaches us is what you send us through the contact form or by email: for that, write to insanyya.support@gmail.com and we will answer within 30 days.
 
 For data handled by third parties (Google, OpenFoodFacts), you can also contact them directly using the links in section 4.
 
@@ -199,7 +213,7 @@ Ads are not personalised for users who have not given consent.
 
 Data on your device (history, favourites, settings) is kept in the app's private storage, which other apps cannot read.
 
-Everything the app sends over the internet (to OpenFoodFacts, Google Play, Google AdMob) uses encrypted connections (HTTPS).
+Everything the app sends over the internet (to OpenFoodFacts, Google Play, Google AdMob, our contact-form program) uses encrypted connections (HTTPS).
 
 We do not run any server that stores personal data. The security of the data on your device also depends on your device (screen lock, encryption).
 
