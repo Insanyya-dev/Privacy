@@ -24,12 +24,12 @@ The app keeps your progress in a database on your phone:
 - your streak, your hint coins (earned, bought and spent), today's number of questions and pages read;
 - the last Mushaf page you read and your khatma plan, if you start one;
 - whether you are Premium, and when your free trial ends;
-- your choices: the riwaya (Hafs or Warsh) and the app language (kept by Android).
+- your choices: the riwaya (Hafs or Warsh), the translation shown under the ayat, and the app language (kept by Android).
 
 This data **never leaves your phone** and is never sent to us. It is not included in Android backups: uninstalling
 the app deletes it.
 
-The Quran text, fonts and questions are inside the app. Reading and playing work without internet.
+The Quran text, fonts, translations and questions are inside the app. Reading and playing work without internet.
 
 ## 2. Free trial date (Google Block Store)
 
