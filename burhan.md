@@ -4,12 +4,15 @@ title: Privacy Policy — Burhan
 
 # Privacy Policy — Burhan
 
-**Last updated:** December 8, 2026  
+**Last updated:** December 9, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
 Burhan is a Quran quiz: every answer is shown with the ayat that prove it. It has no account, no ads, no analytics
 and no tracking. This policy explains the little data involved and where it stays.
+
+The app is available in Arabic, English, French, Urdu, Indonesian, Turkish, Malay, Spanish, German, Bengali and
+Persian; this policy is the reference text.
 
 ---
 
@@ -20,7 +23,8 @@ The app keeps your progress in a database on your phone:
 - the questions you answered and when each one comes back for review;
 - your streak, your hint coins (earned, bought and spent), today's number of questions and pages read;
 - the last Mushaf page you read and your khatma plan, if you start one;
-- whether you are Premium, and when your free trial ends.
+- whether you are Premium, and when your free trial ends;
+- your choices: the riwaya (Hafs or Warsh) and the app language (kept by Android).
 
 This data **never leaves your phone** and is never sent to us. It is not included in Android backups: uninstalling
 the app deletes it.
@@ -39,21 +43,46 @@ Premium and hint-coin packs are bought through Google Play. The app asks Google 
 turn Premium on. **We never receive your payment details**, name or email: Google handles the payment under its own
 privacy policy.
 
-## 4. Internet
+## 4. Contact and "Report a mistake" form (optional)
 
-The app itself sends nothing over the internet. The internet permission is used by Google Play services, for
-purchases (section 3) and the trial date (section 2).
+If, and only if, you fill in and send the **Contact us** form, or **Report a mistake** under a question's proof, the
+following is sent:
 
-## 5. Children
+- the email address you type, so we can reply to you;
+- the subject and the message you write (a report already names the question in its subject, for example
+  "q.074.030.count", and the riwaya when it is Warsh);
+- the app version, the Android version and the app language (added automatically, to help us understand your message).
 
-The app collects no personal information from anyone, children included.
+Your progress, answers, device identifiers, phone model and location are **not** sent.
 
-## 6. Your rights
+The message goes over an encrypted connection (HTTPS) to a small program we run on **Google Apps Script**, inside our
+own Google account, which emails it to our support inbox (**Gmail**, insanyya.support@gmail.com). Google therefore
+processes the message as our email provider. Like any website, Google's servers see the connection's IP address; our
+program does not receive it. We use your message only to answer you and to correct the app, and delete it once it is
+no longer needed.
+
+If the form cannot reach our program, it offers to open your own email app with the text filled in; your message then
+reaches us through your own email provider, by your own action.
+
+Contacting us is optional. Every feature of the app works without it.
+
+## 5. Internet
+
+The app sends nothing over the internet by itself. It connects only when you send the form in section 4, and
+when you open a link yourself (this policy, the sources page). The internet permission is also used by Google Play
+services, for purchases (section 3) and the trial date (section 2).
+
+## 6. Children
+
+The app collects no personal information from anyone, children included. A message sent with the form of section 4
+contains only what its sender chooses to write.
+
+## 7. Your rights
 
 All your data is on your phone: you can delete it by clearing the app's storage or uninstalling it. The trial date
-in Block Store is removed with your Google account's backup data. For any question, write to
-**insanyya.support@gmail.com**.
+in Block Store is removed with your Google account's backup data. To have a message you sent us deleted, or for any
+question, write to **insanyya.support@gmail.com**.
 
-## 7. Changes
+## 8. Changes
 
 If a future version changes what is described here, this page is updated first and its date changes.
