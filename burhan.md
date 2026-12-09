@@ -24,12 +24,14 @@ The app keeps your progress in a database on your phone:
 - your streak, your hint coins (earned, bought and spent), today's number of questions and pages read;
 - the last Mushaf page you read and your khatma plan, if you start one;
 - whether you are Premium, and when your free trial ends;
-- your choices: the riwaya (Hafs or Warsh), the translation shown under the ayat, and the app language (kept by Android).
+- your choices: the riwaya (Hafs or Warsh), the translation shown under the ayat, the look of the pages, whether
+  listening questions are on, and the app language (kept by Android).
 
 This data **never leaves your phone** and is never sent to us. It is not included in Android backups: uninstalling
 the app deletes it.
 
-The Quran text, fonts, translations and questions are inside the app. Reading and playing work without internet.
+The Quran text, fonts, translations and questions are inside the app. Reading and playing work without internet
+(listening questions then show their text).
 
 ## 2. Free trial date (Google Block Store)
 
@@ -66,23 +68,33 @@ reaches us through your own email provider, by your own action.
 
 Contacting us is optional. Every feature of the app works without it.
 
-## 5. Internet
+## 5. Listening questions (recitation)
 
-The app sends nothing over the internet by itself. It connects only when you send the form in section 4, and
-when you open a link yourself (this policy, the sources page). The internet permission is also used by Google Play
-services, for purchases (section 3) and the trial date (section 2).
+Some "Which sura?" questions play the ayah's recitation (Mahmoud Khalil al-Husary) instead of showing its text. To
+play it, the app streams one short audio file from **Quran Foundation**'s audio server (mirrors.quranicaudio.com,
+served through the BunnyCDN network). The request names only that file (which ayah); like any web request it also
+carries your IP address and a technical user agent. No account, identifier, progress or answer is sent, and the
+file is not kept on your phone after it plays. Quran Foundation's privacy policy: <https://quran.com/privacy>
 
-## 6. Children
+You can turn listening questions off in Settings; without internet the question simply shows the text.
+
+## 6. Internet
+
+The app connects only for the listening questions (section 5), when you send the form in section 4, and when you
+open a link yourself (this policy, the sources page). The internet permission is also used by Google Play services,
+for purchases (section 3) and the trial date (section 2).
+
+## 7. Children
 
 The app collects no personal information from anyone, children included. A message sent with the form of section 4
 contains only what its sender chooses to write.
 
-## 7. Your rights
+## 8. Your rights
 
 All your data is on your phone: you can delete it by clearing the app's storage or uninstalling it. The trial date
 in Block Store is removed with your Google account's backup data. To have a message you sent us deleted, or for any
 question, write to **insanyya.support@gmail.com**.
 
-## 8. Changes
+## 9. Changes
 
 If a future version changes what is described here, this page is updated first and its date changes.
