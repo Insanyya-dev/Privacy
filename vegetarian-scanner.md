@@ -4,7 +4,7 @@ title: Privacy Policy — My Vegetarian Scanner
 
 # Privacy Policy — My Vegetarian Scanner
 
-**Last updated:** November 10, 2026  
+**Last updated:** December 9, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -13,12 +13,13 @@ This policy covers both Android apps: **My Vegetarian Scanner** (free, with ads)
 
 ## In short
 - There is no account, no sign-in, no analytics and no crash reporting. We, the developer, receive
-  none of your data.
+  none of your data, except a message you choose to send us.
 - Your settings, scans and saved products stay on your phone.
 - To look up a product, the app sends its barcode (or your search words) to Open Food Facts, a
   free public food database.
 - The free app shows ads from Google AdMob, which collects some device data (see "Ads").
   Premium has no ads.
+- If you send the in-app contact form, your message is delivered to our support inbox (see "Contacting us").
 - We never sell your data.
 
 ## What stays on your phone
@@ -33,6 +34,11 @@ We cannot see any of this.
 The app uses the camera only while the scanner is open, to read barcodes and ingredient labels.
 Both are read **on your phone** (Google ML Kit, on-device). The photos are not uploaded. They are
 sent only if you choose to add a product to Open Food Facts (see below).
+
+ML Kit runs entirely on your phone: images and text are not sent to Google for scanning or reading. Like every app
+that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a
+per-installation identifier that does not identify you or your phone, speed and error codes) so Google can keep it
+working. Google does not pass this data to anyone else (https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Microphone (dictating ingredients)
 If you tap the microphone to dictate an ingredient list, your phone's own speech recognition
@@ -69,18 +75,40 @@ settings (Settings › Privacy › Ads). Google's policy: https://policies.googl
 phone. It doesn't go through the internet, and the free app sends it only to the genuine Premium
 app (checked by its signature).
 
+## Products from our other apps, and the quick answer to Food Additives
+- **Opening a product sent by one of our apps:** another of our apps on your phone can ask this app to show a product's
+  result. Only the barcode (or the ingredient text) goes from one app to the other, directly on your phone. The free app
+  asks you first, because checking it uses one of the day's free scans.
+- **Quick answer:** if you also use our **Food Additives** app, it can ask this app, on your phone, whether a product
+  is vegetarian with your settings. This app answers with a short verdict only (for example "Not vegetarian"). It checks
+  first that the one asking is really our Food Additives app (Google Play signature) and refuses any other app. It uses
+  no network: it answers from the product in your history, or from the ingredient text sent. Nothing is saved and
+  nothing is sent to us.
+
 ## Backups, exports and sharing
 - **Export & backup (Premium):** PDF, CSV and backup files are saved where you choose. You
   control those files.
-- **Android backup:** if backup is turned on in your phone's settings, Android may include the
-  app's data in your Google account backup, which Google encrypts. This is controlled by your
-  phone's backup settings, not by us.
+- **Android backup:** the app keeps its data out of Android's automatic Google account backup. To keep your
+  history when you change phones, use Premium's backup file.
 - **Sharing:** when you share a result, you choose the app and the person it goes to.
 
 ## Contacting us
-"Contact us" and "Report a wrong result" open your own email app. The email includes the app
-version, your phone model and Android version, to help us fix problems. We use your email address
-only to reply.
+"Contact us" (Settings) and "Report a wrong result" (on a result) open a form in the app. If, and only if, you send
+it, the following is sent:
+- the email address you type, so we can reply to you;
+- the subject and the message you write (a report's subject names the product and its barcode);
+- the app version, the Android version and the app language, added automatically to help us understand your message.
+
+The phone model, device identifiers, your location, your history and your settings are **not** sent.
+
+The message goes over an encrypted connection (HTTPS) to a small program we run on **Google Apps Script**, inside
+our own Google account, which emails it to our support inbox (**Gmail**, insanyya.support@gmail.com). Google
+therefore processes the message as our email provider. Like any website, Google's servers see the connection's IP
+address; our program does not receive it and it is never included in the email we read. We use your message only to
+answer you, never for marketing, and never share it. We delete it if you ask.
+
+If the form can't reach us, or you choose to, you can write from your own email app instead; your message then
+reaches us through your own email provider. Contacting us is optional: every feature works without it.
 
 ## Deleting your data
 - In the app: clear your history and remove saved products.
@@ -88,6 +116,7 @@ only to reply.
   uninstall the app.
 - Ads: reset your advertising ID in your phone's settings.
 - Open Food Facts contributions: contact Open Food Facts.
+- Messages you sent us: ask us at insanyya.support@gmail.com and we delete them.
 
 ## Children
 The apps are not directed at children under 13, and we do not knowingly collect personal
