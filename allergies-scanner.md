@@ -4,7 +4,7 @@ title: Privacy Policy — My Allergies Scanner
 
 # Privacy Policy — My Allergies Scanner
 
-**Last updated:** December 1, 2026  
+**Last updated:** December 9, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -94,6 +94,14 @@ The allergy card (for restaurants) is built on your device from your people's al
 
 If you move your data from the Free app to Premium, it goes **directly from one app to the other on your phone** (people, their allergies, My products). Before sending, each app checks that the other one is really ours (Google Play signature). Nothing goes through the internet or through us.
 
+### 2.8a Backup file (Premium)
+
+In Premium you can make a **backup file** (Settings → Back up my data). It holds your people, their allergies and "may contain" choices, your saved products, baskets and shopping list. **You choose where it goes** with your phone's own save window (for example Downloads, Google Drive or a USB stick); the app never sends it anywhere by itself and we never see it. The file is plain text and is not encrypted, so keep it where only you can open it, and delete it when you no longer need it. "Restore a backup" reads only the file you pick.
+
+### 2.8b Quick answer to our Food Additives app
+
+If you also use our **Food Additives** app, it can ask My Allergies Scanner, on your phone, whether a product suits the people you added. My Allergies Scanner answers with **each person's name and a short verdict** (for example "Sam: Good to go"); Premium answers for every person, the Free version for the first person only. The answer goes **directly from one app to the other on your phone**; before answering, the app checks that the one asking is really our Food Additives app (Google Play signature) and refuses any other app. To give the same answer as a scan, it may look the product's barcode up on OpenFoodFacts exactly as a scan does (see 2.3). Nothing is sent to us, and allergies are never sent, only the verdicts.
+
 ### 2.9 Settings stored on your device
 
 The following settings are stored on your device only and never sent anywhere:
@@ -177,7 +185,7 @@ The app does not require an account or a login.
 - Google privacy policy (ML Kit, Play services, AdMob, UMP): <https://policies.google.com/privacy>
 - Google AdMob partner policies: <https://support.google.com/admob/answer/6128543>
 
-ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading.
+ML Kit runs entirely on your device: images and text are not sent to Google for scanning or reading. Like every app that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a per-installation identifier that does not identify you or your phone, speed and error codes) so Google can keep it working. Google does not pass this data to anyone else (<https://developers.google.com/ml-kit/android-data-disclosure>).
 
 ---
 
@@ -188,6 +196,8 @@ ML Kit runs entirely on your device: images and text are not sent to Google for 
 **Everything at once:** clear the app's data (Android Settings → Apps → My Allergies Scanner → Storage → Clear data) or uninstall the app.
 
 **Android backup:** managed in your own Google account (see 2.10).
+
+**Backup files (Premium):** stored where you chose to save them; delete them there (see 2.8a).
 
 **Advertising data (Free version):** handled by Google under its own retention rules. You can manage it at <https://myaccount.google.com>.
 
