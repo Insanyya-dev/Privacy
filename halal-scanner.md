@@ -4,7 +4,7 @@ title: Privacy Policy — My Halal Scanner
 
 # Privacy Policy — My Halal Scanner
 
-**Last updated:** November 19, 2026  
+**Last updated:** December 11, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -131,6 +131,7 @@ If, and only if, you fill in and send the contact form, the following is sent:
 - the email address you type, so we can reply to you;
 - the subject and the message you write;
 - the app version, the Android version and the app language (added automatically, to help us understand your report).
+- for "Report a wrong result" only: the result the app showed you for that product (its barcode, or the ingredient text you typed or photographed, the answer and the ingredients it flagged) and your avoid choices and strictness, so we see the same result as you. Of your own words, only how many you have is sent, never the words. The form shows you this text before you send it.
 
 The phone model, device identifiers and your location are **not** sent.
 
