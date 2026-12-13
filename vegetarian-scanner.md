@@ -4,7 +4,7 @@ title: Privacy Policy — My Vegetarian Scanner
 
 # Privacy Policy — My Vegetarian Scanner
 
-**Last updated:** December 9, 2026  
+**Last updated:** December 13, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -98,6 +98,10 @@ it, the following is sent:
 - the email address you type, so we can reply to you;
 - the subject and the message you write (a report's subject names the product and its barcode);
 - the app version, the Android version and the app language, added automatically to help us understand your message.
+- for "Report a wrong result" only: the result the app showed you for that product (its barcode, or the ingredient text
+  you typed or photographed, the answer, the ingredients it flagged and the product's labels it read) and your "What to
+  avoid" choices and doubt level, so we see the same result as you. Of your own words, only how many you have is sent,
+  never the words. The form shows you this text before you send it.
 
 The phone model, device identifiers, your location, your history and your settings are **not** sent.
 
