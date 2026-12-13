@@ -4,7 +4,7 @@ title: Privacy Policy — Food Additives
 
 # Privacy Policy — Food Additives
 
-**Last updated:** December 8, 2026  
+**Last updated:** December 13, 2026  
 **Developer:** insanyya-dev  
 **Contact:** insanyya.support@gmail.com
 
@@ -72,8 +72,8 @@ When you scan a barcode, or when the app checks a product you watch (2.5), the a
 
 The app asks for camera permission to scan barcodes and to read ingredient lists.
 
-- Barcode scanning and text reading happen **entirely on your device** (Google ML Kit, on-device). The images are **never** sent to any server.
-- Photos are not saved and are never uploaded.
+- Barcode scanning and text reading happen **entirely on your device** (Google ML Kit, on-device). The images are not sent to any server for scanning or reading.
+- Photos are not saved and are not uploaded, unless you choose to add a product to OpenFoodFacts (2.11): only the photos you pick there are sent.
 - The app never reads the photos in your gallery.
 
 ### 2.5 Watched products and notifications
@@ -133,6 +133,10 @@ You can opt out of personalised ads or reset your Advertising ID in Android Sett
 
 On a product's page you can tap "Open in" one of our other apps (for example Vegetarian or Halal Scanner) if you have it installed. The product's barcode, name and ingredient list are then handed to that app **on your phone**, through Android; nothing is sent over the internet and nothing reaches us. If the app is not installed, its Google Play page opens instead.
 
+### 2.11 Adding a product to OpenFoodFacts (optional)
+
+When OpenFoodFacts has no ingredient list for a product, you can choose "Add to Open Food Facts". The details you enter there (name, brand, ingredients and the photos you choose) are sent to OpenFoodFacts through the app's contributor account, together with the barcode, and are **published publicly** under the Open Database License, so that everyone can use them. Nothing is sent unless you confirm. Please don't include people or personal information in these photos. Debug versions of the app only send to OpenFoodFacts' test server.
+
 ## 3. Data we do not collect
 
 Apart from what you choose to send us through the contact form or by email (section 2.8), we do **not** collect or have access to:
@@ -154,7 +158,7 @@ The app does not require an account or a login.
 
 | Service | Used for | Purpose |
 |---|---|---|
-| OpenFoodFacts API | everyone | Product information (name, ingredients, additives) |
+| OpenFoodFacts API | everyone | Product information (name, ingredients, additives); products you choose to add (2.11) |
 | Google ML Kit (on-device) | everyone | Barcode scanning, text reading |
 | Google Play services and Google Play Billing | everyone | App delivery, updates, Premium purchase |
 | Google Block Store | everyone | Remembers the end of the free trial across reinstalls (2.6) |
@@ -179,6 +183,8 @@ ML Kit runs entirely on your device: images and text are not sent to Google for 
 **Trial end date in Block Store and Android backup:** kept in your own Google account backup (see 2.6 and 2.7); you control it in Android Settings → Google → Backup.
 
 **Advertising data (Free users):** handled by Google under its own retention rules. You can manage it at <https://myaccount.google.com>.
+
+**Products you add to OpenFoodFacts (2.11):** public on OpenFoodFacts; to remove a contribution, contact OpenFoodFacts (<https://world.openfoodfacts.org/contact>).
 
 **Messages and emails you send us:** kept in our support inbox as long as needed to answer you. Write to insanyya.support@gmail.com and we will delete your messages and email address, unless the law requires us to keep them.
 
