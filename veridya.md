@@ -32,7 +32,7 @@ We cannot see any of this.
 
 ## Camera and photos
 The app uses the camera only while the scanner is open, to read barcodes and ingredient labels. You can also pick a
-photo from your gallery. Both are read **on your phone** (Google ML Kit, on-device). The photos are not uploaded.
+photo from your gallery. Both are read **on your phone** (Google ML Kit, on-device). The photos are not uploaded, unless you send them yourself to Open Food Facts (see below).
 
 ML Kit runs entirely on your phone: images and text are not sent to Google for scanning or reading. Like every app
 that uses it, ML Kit sends Google a small diagnostic report (phone model and Android version, app name and version, a
@@ -50,7 +50,10 @@ cosmetic products. The app connects to them to:
 - look up a product when you scan its barcode (the barcode is sent);
 - search for products (your search words, and the country you choose to search in, are sent; the search signs in with
   the app's own Open Food Facts account, never with yours);
-- show product photos.
+- show product photos;
+- add or correct a food product, only when you press "Send to OpenFoodFacts": the barcode, the text you typed (name,
+  brand, ingredients…) and the photos you chose are sent under the app's own Open Food Facts account, not your name.
+  Open Food Facts publishes them for everyone, under its open licence, so photograph only the pack.
 
 Like any website, they receive your IP address. Their privacy policy: https://world.openfoodfacts.org/privacy
 
